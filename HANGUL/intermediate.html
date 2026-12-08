@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="Intermediate Korean practice with real-life situations, listening, and dictation.">
+  <title>Intermediate Korean Practice — Read Korean Really</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="intermediate.css">
+  <script src="intermediate.js" defer></script>
+</head>
+<body>
+  <header class="exam-header"><a class="brand" href="index.html"><span class="brand-mark">한</span><span>Read Korean Really</span></a><div class="header-right"><span class="level-chip">INTERMEDIATE PRACTICE</span><a href="assessment.html" class="back-link">Exit</a></div></header>
+  <main class="exam-main">
+    <section class="exam-card" id="exam-start">
+      <div class="exam-hero-top"><span class="kicker">REAL-LIFE KOREAN · PRACTICE SET 01</span><span class="exam-stamp">중급</span></div>
+      <div class="exam-hero-content"><div class="exam-icon">LEVEL 02</div><h1>Choose your<br><em>practice mode.</em></h1><p>Pick a focused set of questions. Instructions and controls are in English; the Korean test content stays in Korean.</p><div class="mode-options"><button class="mode-option" data-mode="Situation"><span class="mode-number">01</span><span class="mode-copy"><strong>Situation Q&amp;A</strong><small>10 everyday situations · Choose the best response</small></span><span class="mode-arrow">→</span></button><button class="mode-option" data-mode="Listening"><span class="mode-number">02</span><span class="mode-copy"><strong>Listening</strong><small>10 audio questions · Listen and choose an answer</small></span><span class="mode-arrow">→</span></button><button class="mode-option" data-mode="Dictation"><span class="mode-number">03</span><span class="mode-copy"><strong>Dictation</strong><small>10 audio prompts · Type the Korean answer</small></span><span class="mode-arrow">→</span></button><button class="mode-option" data-mode="Speaking"><span class="mode-number">04</span><span class="mode-copy"><strong>Listen &amp; repeat</strong><small>10 question and response pairs · Practice pronunciation</small></span><span class="mode-arrow">→</span></button><button class="mode-option readit-option" data-mode="ReadIt"><span class="mode-number">05</span><span class="mode-copy"><strong>Read it</strong><small>50 Korean sentences · Hold the mic and read aloud</small></span><span class="mode-arrow">→</span></button></div><div class="exam-note"><span>✓</span> Korean audio, a Hangul keyboard, and optional voice practice are included.</div></div>
+      <div class="exam-hero-foot"><span>10 items per set · 50 reading sentences</span><span>Situations · Listening · Writing · Speaking · Reading</span><span>Progress saved on this device</span></div>
+    </section>
+
+    <section class="question-card" id="question-view" hidden>
+      <div class="question-header"><a class="mini-brand" href="index.html"><span class="brand-mark">한</span> Intermediate practice</a><button class="exit-button" id="exit-exam">Exit ×</button></div>
+      <div class="question-progress"><div class="question-meta"><span id="question-number">Question 1 / 12</span><span id="question-kind">Situation</span></div><div class="progress-track"><span id="progress-fill"></span></div></div>
+      <div class="question-body"><div class="question-scenario" id="scenario" hidden></div><div class="listening-player" id="listening-player" hidden><span class="sound-wave" aria-hidden="true">〰</span><div><strong id="listening-title">Listening</strong><small id="listening-instruction">Listen to the audio and choose an answer.</small></div><button class="play-audio" id="play-audio" aria-label="Play audio again">▶</button></div><div class="question-instruction" id="question-instruction">Read the dialogue and choose the best answer.</div><h1 id="question-title"></h1><div class="speaking-practice" id="speaking-practice" hidden><div class="response-label">REPEAT THE RESPONSE</div><div class="spoken-response" id="spoken-response" lang="ko"></div><div class="speaking-actions"><button class="record-speech" id="record-speech" type="button">🎙 Record your voice</button><button class="mark-spoken" id="mark-spoken" type="button">I practiced this phrase</button></div><div class="speech-feedback" id="speech-feedback" aria-live="polite"></div></div><div class="read-aloud-practice" id="read-aloud-practice" hidden><div class="response-label">READ THIS SENTENCE ALOUD · NO AUDIO GUIDE</div><div class="read-aloud-sentence" id="read-aloud-sentence" lang="ko"></div><button class="hold-to-read" id="hold-to-read" type="button" aria-label="Press and hold to read the sentence aloud"><span class="mic-symbol">🎙</span><span id="hold-label">Hold to read</span></button><div class="read-aloud-feedback" id="read-aloud-feedback" aria-live="polite">Press and hold the mic while you read.</div></div><div class="choice-list" id="choice-list"></div><div class="dictation-area" id="dictation-area" hidden><label for="korean-answer">Type the sentence you hear.</label><textarea id="korean-answer" rows="2" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type your answer in Korean"></textarea><div class="keyboard-hint">Use the on-screen keyboard if you don’t have a Korean keyboard.</div><div class="hangul-keyboard" id="hangul-keyboard" aria-label="Hangul virtual keyboard"></div><div class="keyboard-actions"><button type="button" id="space-key">Space</button><button type="button" id="backspace-key">⌫ Backspace</button><button type="button" id="clear-key">Clear</button></div></div><div class="answer-feedback" id="answer-feedback" hidden></div></div>
+      <div class="question-footer"><span id="footer-hint">Select an answer.</span><button class="exam-button" id="submit-answer" disabled>Check answer <span>→</span></button></div>
+    </section>
+
+    <section class="result-card" id="exam-result" hidden>
+      <div class="result-confetti" aria-hidden="true"></div><span class="kicker">PRACTICE COMPLETE</span><div class="result-seal">DONE</div><h1 id="result-title">Practice complete!</h1><p id="result-message"></p><div class="result-score"><div><strong id="score-value">0 / 10</strong><small id="score-label">Correct</small></div><i></i><div><strong id="score-percent">0%</strong><small id="percent-label">Score</small></div><i></i><div><strong id="score-level">Keep practicing</strong><small>Status</small></div></div><div class="mistake-review" id="mistake-review" hidden><h2>Review your missed answers</h2><div id="mistake-list"></div></div><div class="result-actions"><button class="exam-button" id="try-again">Try again <span>↻</span></button><a class="secondary-button" href="memorize.html">Back to reviewer</a></div></section>
+    <footer class="exam-footer"><span>READ KOREAN REALLY</span><span>All rights reserved © 2026</span></footer>
+  </main>
+</body>
+</html>

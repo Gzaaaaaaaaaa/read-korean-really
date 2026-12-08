@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="Test your Hangul reading and Korean basics.">
+  <title>Hangul quiz — Read Korean Really</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assessment.css">
+  <link rel="stylesheet" href="quiz.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <header class="assessment-header"><a class="brand" href="index.html"><span class="brand-mark">한</span><span>Read Korean Really</span></a><a class="back-link" href="memorize.html">← <span>Back to review</span></a></header>
+  <main class="quiz-main">
+    <section class="quiz-card" aria-live="polite">
+      <div class="quiz-start" id="quiz-start"><span class="kicker">HANGUL PRACTICE</span><div class="quiz-mark">가</div><h1>Ready to see<br><em>what you remember?</em></h1><p>The question pool covers all 24 basic Hangul letters and simple Korean sentences. Choose how long you want to practice.</p><div class="length-label">HOW MANY QUESTIONS?</div><div class="length-picker" role="group" aria-label="Choose quiz length"><button type="button" class="length-choice selected" data-count="10" aria-pressed="true"><strong>10</strong><span>items</span></button><button type="button" class="length-choice" data-count="50" aria-pressed="false"><strong>50</strong><span>items</span></button><button type="button" class="length-choice" data-count="100" aria-pressed="false"><strong>100</strong><span>items</span></button></div><button class="button button-dark" id="begin-quiz">Start the quiz <span>→</span></button></div>
+      <div class="quiz-question" id="quiz-question" hidden><div class="question-top"><span class="kicker" id="question-count">QUESTION 1 OF 10</span><button class="exit-quiz" id="exit-quiz" aria-label="Exit quiz">×</button></div><div class="progress-track"><span id="progress-fill"></span></div><span class="question-tag" id="question-tag">LETTER SOUNDS</span><h1 id="question-title"></h1><div class="prompt-card" id="question-prompt" hidden></div><div class="answer-list" id="answer-list"></div><div class="question-bottom"><span id="feedback" aria-live="polite">Choose your answer, then continue</span><button class="button button-dark" id="next-question" disabled>Next question <span>→</span></button></div></div>
+      <div class="quiz-result" id="quiz-result" hidden><div class="confetti" aria-hidden="true"></div><span class="kicker">QUIZ COMPLETE</span><div class="celebration-mark" id="celebration-mark">축하</div><div class="celebration-stamp">✦ &nbsp; NICE WORK &nbsp; ✦</div><h1 id="result-title">축하해요!</h1><p id="result-copy">You did it. Every answer is another step toward reading Korean.</p><div class="score-summary"><div class="score-number"><strong id="score-number">0/5</strong><span>correct answers</span></div><div class="score-divider"></div><div class="score-status"><span class="status-label">YOUR RESULT</span><strong id="score-status">Great start</strong><span id="score-percent">0% score</span></div></div><div class="result-actions"><a class="button button-dark" href="memorize.html">Back to review <span>↗</span></a><button class="text-button" id="retake-quiz">Try again</button></div></div>
+    </section>
+    <footer class="assessment-footer"><span>READ KOREAN REALLY</span><span>All rights reserved © 2026</span></footer>
+  </main>
+</body>
+</html>

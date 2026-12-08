@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="A friendly, focused way to learn Hangul and start reading Korean.">
+  <title>Read Korean Really — from the very first letter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Read Korean Really home"><span class="brand-mark">한</span><span>Read Korean Really</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#top">Home</a><a href="#method">The method</a><a href="#letters">Letters</a><a href="#about">About Hangul</a>
+    </nav>
+    <a class="header-cta" href="#start">Start learning <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR FIRST STEP INTO KOREAN</div>
+        <h1>Read Korean.<br><em>Really.</em></h1>
+        <p class="hero-lede">Meet Hangul, the wonderfully logical Korean alphabet. Learn the letters, put them together, and read your very first words.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#start">Start with the alphabet <span>→</span></a><a class="text-link" href="#method">See how it works <span>↓</span></a></div>
+        <div class="social-proof"><div class="avatar-stack" aria-hidden="true"><span>지</span><span>민</span><span>수</span></div><p><strong>A little practice goes a long way.</strong><br>Start reading in your first lesson.</p></div>
+      </div>
+      <div class="hero-art" aria-label="Korean letters and a notebook illustration">
+        <div class="sun-orb"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span> 24 letters · one simple system</div>
+        <div class="letter-card card-back"><span>ㅁ</span></div><div class="letter-card card-mid"><span>ㅏ</span></div>
+        <div class="letter-card card-front"><span>한</span><small>han · one</small></div>
+        <div class="floating-note note-bottom"><span class="sound-wave">〰</span> sounds like <strong>“han”</strong></div>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
+      </div>
+      <div class="hero-foot"><span>01 — THE BEGINNING</span><span>작은 시작, 큰 세계 <i>A small start, a big world</i></span></div>
+    </section>
+
+    <section class="method section-wrap" id="method">
+      <div class="section-heading"><span class="kicker">A CLEAR PATH FORWARD</span><h2>From curious to<br><em>confident reader.</em></h2></div>
+      <div class="steps">
+        <article class="step"><span class="step-no">01</span><div class="step-glyph">ㄱ</div><h3>Meet the letters</h3><p>Get to know each consonant and vowel, one sound at a time.</p></article>
+        <article class="step"><span class="step-no">02</span><div class="step-glyph glyph-block">가</div><h3>Build a syllable</h3><p>See how simple shapes fit together into a Korean sound.</p></article>
+        <article class="step"><span class="step-no">03</span><div class="step-glyph glyph-word">가나다</div><h3>Start reading</h3><p>Put your new skills to work with real words and tiny wins.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-card"><span class="kicker">A LETTERFORM WITH A STORY</span><div class="about-big-letter">ㅎ</div><h2>Made to be<br><em>understood.</em></h2><p>Hangul was created so people could learn to read and write with ease. Its letters reflect the shapes your mouth makes as you speak, and they combine into tidy syllable blocks.</p><div class="about-caption"><span>한글</span><span>han-geul · the Korean writing system</span></div></div>
+    </section>
+
+    <section class="letter-section" id="letters">
+      <div class="letter-section-inner"><div><span class="kicker">A QUICK LOOK</span><h2>Small shapes.<br><em>Big possibilities.</em></h2><p>Hangul letters are beautifully systematic. Tap a letter to hear its sound and save it for practice.</p><a class="text-link" href="#start">Explore your first lesson <span>→</span></a></div><div class="letter-explorer"><div class="letter-grid" id="letter-grid" aria-label="Hangul letters"></div><div class="letter-detail" id="letter-detail" aria-live="polite"><span class="detail-char">ㄱ</span><span><strong>giyeok</strong><small>Sounds like “g” in go</small></span><button class="save-letter" id="save-letter" aria-label="Save this letter">♡</button></div></div></div>
+    </section>
+
+    <section class="start-section" id="start"><div class="start-inner"><div class="start-mark">한</div><span class="kicker">YOUR NEXT CHAPTER STARTS HERE</span><h2>One letter at a time.</h2><p>Pick up where you left off, or begin your first practice session. Your progress stays right here on this device.</p><a class="button button-light" href="assessment.html">Begin your first lesson <span>→</span></a><div class="progress-note" id="progress-note">No account needed · Progress saved on this device</div></div><footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">한</span><span>Read Korean Really</span></a><span>All rights reserved © 2026</span></footer></section>
+  </main>
+</body>
+</html>

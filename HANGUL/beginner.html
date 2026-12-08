@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="A gentle introduction to Korean letters, sounds, and first words.">
+  <title>Start with Hangul — Read Korean Really</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="beginner.css">
+  <script src="beginner.js" defer></script>
+</head>
+<body>
+  <header class="lesson-header"><a class="brand" href="index.html"><span class="brand-mark">한</span><span>Read Korean Really</span></a><a class="back-link" href="assessment.html">← Back to assessment</a></header>
+  <main>
+    <section class="lesson-hero">
+      <span class="kicker">YOUR FIRST HANGUL LESSON</span>
+      <div class="hero-hangul" aria-hidden="true">ㄱ ㅏ → 가</div>
+      <h1>Start with a sound.<br><em>Read your first word.</em></h1>
+      <p>Korean letters are sound pieces. Learn a few, put them together, and you can start reading. Tap a letter or word to hear it.</p>
+      <a class="scroll-link" href="#letters">Meet the letters <span>↓</span></a>
+    </section>
+
+    <section class="lesson-section" id="letters">
+      <div class="lesson-heading"><span class="kicker">01 · CONSONANTS</span><h2>Letters that begin<br>the sound.</h2><p>These are their names and a simple sound to help you remember.</p></div>
+      <div class="beginner-grid" id="beginner-consonants"></div>
+      <div class="lesson-heading vowel-heading"><span class="kicker">02 · VOWELS</span><h2>Letters that open<br>the sound.</h2><p>Vowels can be read on their own. Tap one to hear it.</p></div>
+      <div class="beginner-grid vowel-grid" id="beginner-vowels"></div>
+      <aside class="sound-note"><span>한</span><p><strong>Letters don’t have word meanings by themselves.</strong><br>Each one represents a sound. Put sounds together and you can read words.</p></aside>
+    </section>
+
+    <section class="lesson-section syllable-section">
+      <div class="lesson-heading"><span class="kicker">03 · PUT THEM TOGETHER</span><h2>Sounds make<br><em>syllable blocks.</em></h2><p>A Korean syllable groups its sounds into one neat block.</p></div>
+      <div class="build-examples">
+        <button class="build-card audio-card" data-speak="가" aria-label="Hear 가, ga"><span class="equation"><i>ㄱ</i><b>+</b><i>ㅏ</i><b>=</b><strong>가</strong></span><small>g/k + a → ga</small></button>
+        <button class="build-card audio-card" data-speak="나" aria-label="Hear 나, na"><span class="equation"><i>ㄴ</i><b>+</b><i>ㅏ</i><b>=</b><strong>나</strong></span><small>n + a → na</small></button>
+        <button class="build-card audio-card" data-speak="마" aria-label="Hear 마, ma"><span class="equation"><i>ㅁ</i><b>+</b><i>ㅏ</i><b>=</b><strong>마</strong></span><small>m + a → ma</small></button>
+      </div>
+      <div class="word-examples"><span class="kicker">NOW TRY THESE WORDS</span><div class="word-row"><button class="word-card audio-card" data-speak="나무"><strong>나무</strong><small>na-mu · tree</small></button><button class="word-card audio-card" data-speak="바다"><strong>바다</strong><small>ba-da · sea</small></button><button class="word-card audio-card" data-speak="가방"><strong>가방</strong><small>ga-bang · bag</small></button></div></div>
+    </section>
+
+    <section class="lesson-section phrase-section">
+      <div class="lesson-heading"><span class="kicker">04 · FIRST PHRASES</span><h2>Read a little<br><em>Korean.</em></h2><p>Tap each phrase to listen, then try reading it aloud.</p></div>
+      <div class="phrase-list">
+        <button class="phrase-card audio-card" data-speak="안녕하세요"><span lang="ko">안녕하세요.</span><small>an-nyeong-ha-se-yo · Hello.</small><b aria-hidden="true">▶</b></button>
+        <button class="phrase-card audio-card" data-speak="감사합니다"><span lang="ko">감사합니다.</span><small>gam-sa-ham-ni-da · Thank you.</small><b aria-hidden="true">▶</b></button>
+      </div>
+    </section>
+
+    <section class="next-step"><div class="next-mark">한글</div><span class="kicker">READY FOR MORE?</span><h2>Keep the letters<br><em>close by.</em></h2><p>Open your reviewer to practice the full alphabet and more sentences. You can take a quiz whenever you’re ready.</p><a class="button button-light" href="memorize.html">Go to the reviewer <span>→</span></a></section>
+    <footer class="lesson-footer"><a class="brand" href="index.html"><span class="brand-mark">한</span><span>Read Korean Really</span></a><span>All rights reserved © 2026</span></footer>
+  </main>
+</body>
+</html>

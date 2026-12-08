@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="Review Hangul letters and simple Korean sentences, then take a short quiz.">
+  <title>Hangul memorizing practice — Read Korean Really</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assessment.css">
+  <link rel="stylesheet" href="memorize.css">
+  <script src="memorize.js" defer></script>
+</head>
+<body>
+  <header class="assessment-header">
+    <a class="brand" href="index.html" aria-label="Read Korean Really home"><span class="brand-mark">한</span><span>Read Korean Really</span></a>
+    <a class="back-link" href="assessment.html">← <span>Assessment</span></a>
+  </header>
+  <main class="memory-main">
+    <section class="memory-hero">
+      <span class="kicker">BASIC · MEMORIZING SECTION</span>
+      <div class="memory-hero-glyph" aria-hidden="true">한글</div>
+      <h1>Let the letters<br><em>feel familiar.</em></h1>
+      <p>Take your time with the sounds and sentences. Tap a letter to hear its Korean name and reveal a pronunciation hint.</p>
+      <a class="scroll-cue" href="#alphabet">Start reviewing <span>↓</span></a>
+    </section>
+
+    <section class="memory-section" id="alphabet">
+      <div class="memory-heading"><span class="kicker">THE 24 BASIC LETTERS</span><h2>Consonants & vowels</h2><p>Tap a card to show or hide its sound hint.</p></div>
+      <div class="letter-groups">
+        <div class="memory-group"><div class="group-title"><span>01</span><h3>Consonants</h3><small>자음</small></div><div class="memory-grid" id="consonant-grid"></div></div>
+        <div class="memory-group"><div class="group-title"><span>02</span><h3>Vowels</h3><small>모음</small></div><div class="memory-grid" id="vowel-grid"></div></div>
+      </div>
+    </section>
+
+    <section class="sentence-section" id="sentences">
+      <div class="memory-heading"><span class="kicker">READ A FEW SIMPLE SENTENCES</span><h2>Little phrases,<br><em>real Korean.</em></h2></div>
+      <div class="sentence-list">
+        <article class="sentence-card"><span class="sentence-number">01</span><div class="sentence-copy"><strong lang="ko">안녕하세요.</strong><small>Annyeonghaseyo</small><button class="sentence-audio" type="button" data-speak="안녕하세요" aria-label="Play pronunciation: 안녕하세요">▶</button></div><p>Hello.</p></article>
+        <article class="sentence-card"><span class="sentence-number">02</span><div class="sentence-copy"><strong lang="ko">감사합니다.</strong><small>Gamsahamnida</small><button class="sentence-audio" type="button" data-speak="감사합니다" aria-label="Play pronunciation: 감사합니다">▶</button></div><p>Thank you.</p></article>
+        <article class="sentence-card"><span class="sentence-number">03</span><div class="sentence-copy"><strong lang="ko">저는 학생이에요.</strong><small>Jeoneun haksaeng-ieyo</small><button class="sentence-audio" type="button" data-speak="저는 학생이에요" aria-label="Play pronunciation: 저는 학생이에요">▶</button></div><p>I am a student.</p></article>
+        <article class="sentence-card"><span class="sentence-number">04</span><div class="sentence-copy"><strong lang="ko">물 주세요.</strong><small>Mul juseyo</small><button class="sentence-audio" type="button" data-speak="물 주세요" aria-label="Play pronunciation: 물 주세요">▶</button></div><p>Water, please.</p></article>
+      </div>
+      <a class="button button-dark quiz-launch" href="quiz.html">Take a quiz <span>→</span></a>
+    </section>
+
+    <footer class="assessment-footer"><span>READ KOREAN REALLY</span><span>All rights reserved © 2026</span></footer>
+  </main>
+</body>
+</html>

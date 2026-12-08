@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="Take a short Korean reading assessment and find the right place to begin.">
+  <title>Quick Korean check-in — Read Korean Really</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assessment.css">
+  <script src="assessment.js" defer></script>
+</head>
+<body>
+  <header class="assessment-header">
+    <a class="brand" href="index.html" aria-label="Read Korean Really home"><span class="brand-mark">한</span><span>Read Korean Really</span></a>
+    <a class="back-link" href="index.html">← <span>Back to home</span></a>
+  </header>
+  <main class="assessment-main">
+    <section class="assessment-card" aria-live="polite">
+      <div class="assessment-intro" id="level-screen">
+        <span class="kicker">LET’S FIND YOUR STARTING POINT</span>
+        <div class="intro-glyph" aria-hidden="true">가</div>
+        <h1>What’s your Korean<br><em>level?</em></h1>
+        <p>Choose the option that feels closest to where you are right now.</p>
+        <div class="level-options"><button class="answer-option level-choice" id="choose-basic"><span>Basic</span><small>I’m learning the foundations</small><b>→</b></button><button class="answer-option level-choice" id="choose-intermediate"><span>Intermediate</span><small>I know the basics and can read some Korean</small><b>→</b></button></div>
+      </div>
+      <div class="assessment-intro" id="literacy-screen" hidden>
+        <span class="kicker">BASIC · ONE QUICK QUESTION</span><div class="intro-glyph" aria-hidden="true">한글</div>
+        <h1>Can you read and write<br><em>Korean?</em></h1>
+        <p>This helps us choose the right practice for you.</p>
+        <div class="level-options"><button class="answer-option level-choice" id="choose-can"><span>Yes, I can</span><small>I can read and write Hangul</small><b>→</b></button><button class="answer-option level-choice" id="choose-cant"><span>Not yet</span><small>I’m still learning the alphabet</small><b>→</b></button></div>
+        <button class="text-button back-step" id="back-to-level">← Back to level</button>
+      </div>
+      <div class="result-screen" id="unavailable-screen" hidden>
+        <span class="kicker">INTERMEDIATE</span><div class="result-glyph">잠시</div>
+        <h1>Coming soon</h1><p>Intermediate lessons aren’t available just yet. We’re building more Korean reading practice and will add this level soon.</p>
+        <div class="result-actions"><a class="button button-dark" href="index.html">Back to home <span>→</span></a><button class="text-button" id="choose-basic-again">Try Basic</button></div>
+      </div>
+      <div class="result-screen" id="beginner-screen" hidden>
+        <span class="kicker">BASIC · START WITH HANGUL</span><div class="result-glyph">ㄱ</div>
+        <h1>Let’s learn the alphabet</h1><p>That’s a perfect place to begin. Start by exploring the Korean letters on the landing page, then come back for more reading practice.</p>
+        <div class="result-actions"><a class="button button-dark" href="index.html#letters">Explore the letters <span>→</span></a><button class="text-button" id="back-to-literacy">Go back</button></div>
+      </div>
+    </section>
+    <footer class="assessment-footer"><span>READ KOREAN REALLY</span><span>All rights reserved © 2026</span></footer>
+  </main>
+</body>
+</html>
